@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>laizy — Katalog Game Santai &amp; Instan</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Animated Ambient Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+  <canvas id="constellation-bg" aria-hidden="true"></canvas>
+
+  <!-- Floating Pill Navigation -->
+  <header class="nav-shell">
+    <div class="navbar-pill">
+      <div class="nav-left">
+        <a href="#top" class="brand" aria-label="laizy Beranda">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="laizyGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#ff2e7e" />
+                  <stop offset="55%" stop-color="#8b5cf6" />
+                  <stop offset="100%" stop-color="#06b6d4" />
+                </linearGradient>
+              </defs>
+              <rect width="32" height="32" rx="10" fill="url(#laizyGrad)" />
+              <path d="M11 10.5L11 20.5H20.5" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="20.5" cy="12" r="2.6" fill="#fde047" />
+            </svg>
+          </span>
+          <span class="brand-text">laiz<span class="brand-accent">y</span></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Menu utama">
+          <a href="#hero" class="nav-link active">EXPLORE</a>
+          <a href="#katalog" class="nav-link">KATALOG</a>
+          <a href="#katalog" class="nav-link" data-quick-cat="terlaris">DEALS</a>
+          <a href="#perks" class="nav-link">KEUNGGULAN</a>
+        </nav>
+      </div>
+
+      <div class="nav-right">
+        <label class="search-box" aria-label="Cari game">
+          <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="9" cy="9" r="5.5" />
+            <path d="M13.5 13.5L17 17" stroke-linecap="round" />
+          </svg>
+          <input id="search-input" type="search" placeholder="Cari di laizy..." autocomplete="off" />
+        </label>
+
+        <button id="mobile-search-toggle" class="cart-btn mobile-only-btn" type="button" aria-label="Cari game">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="9" cy="9" r="5.5" />
+            <path d="M13.5 13.5L17 17" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <button id="cart-btn" class="cart-btn" type="button" aria-label="Keranjang belanja">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M3 4H5.2L7.4 14.5C7.6 15.4 8.4 16 9.3 16H18.2C19.1 16 19.9 15.4 20.1 14.5L21.5 7.5H6" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="9.5" cy="19.5" r="1.3" fill="currentColor" stroke="none" />
+            <circle cx="18" cy="19.5" r="1.3" fill="currentColor" stroke="none" />
+          </svg>
+          <span id="cart-badge" class="cart-badge hidden">0</span>
+        </button>
+
+        <button id="login-btn" class="btn-primary" type="button"><span class="desktop-label">Masuk / Daftar</span><span class="mobile-label">Masuk</span></button>
+      </div>
+    </div>
+
+    <!-- Mobile Expandable Search Bar -->
+    <div id="mobile-search-bar" class="mobile-search-bar hidden">
+      <label class="mobile-search-inner" aria-label="Cari game di HP">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="9" cy="9" r="5.5" />
+          <path d="M13.5 13.5L17 17" stroke-linecap="round" />
+        </svg>
+        <input id="mobile-search-input" type="search" placeholder="Cari game di laizy..." autocomplete="off" />
+      </label>
+    </div>
+  </header>
+
+  <main id="top" class="container main-content">
+    <!-- Asymmetric Split Hero + Interactive Spotlight -->
+    <section id="hero" class="hero-split">
+      <div class="hero-copy">
+        <div class="hero-badge reveal-up" style="--delay: 0.05s;">
+          <span class="pulse-dot"></span>
+          <span>LAIZY GAME STORE • INSTAN &amp; HEMAT S/D 96%</span>
+        </div>
+
+        <h1 class="hero-title reveal-up" style="--delay: 0.14s;">
+          Main Santai,<br />
+          Harga <span class="shimmer-text">Tetap Ringan.</span>
+        </h1>
+
+        <p class="hero-subtitle reveal-up" style="--delay: 0.22s;">
+          Selamat datang di <strong>laizy</strong> — katalog game PC pilihan dengan aktivasi cepat, diskon besar setiap hari, dan request game gratis tanpa ribet.
+        </p>
+
+        <div class="hero-actions reveal-up" style="--delay: 0.3s;">
+          <a href="#katalog" class="btn-primary btn-lg">
+            Jelajahi Katalog
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M8 3v10M4 9l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <button id="hero-request-btn" class="btn-glass btn-lg" type="button">
+            Request Game Gratis
+          </button>
+        </div>
+
+        <div class="hero-stats reveal-up" style="--delay: 0.38s;">
+          <div class="stat-item">
+            <strong class="stat-num" data-target="96" data-suffix="%">0%</strong>
+            <span>Maksimal Diskon</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong class="stat-num" data-target="100" data-suffix="%">0%</strong>
+            <span>Garansi Akses</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong class="stat-num" data-target="24" data-suffix="/7">0/7</strong>
+            <span>Bantuan Santai</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Interactive Spotlight -->
+      <div class="hero-spotlight reveal-up" style="--delay: 0.2s;">
+        <div id="spotlight-card" class="spotlight-card">
+          <div class="spotlight-media">
+            <img id="spotlight-img" src="./assets/wukong.svg" alt="Featured Game" />
+            <span id="spotlight-discount" class="spotlight-discount">-96%</span>
+            <span class="spotlight-tag">SPOTLIGHT PILIHAN</span>
+          </div>
+          <div class="spotlight-body">
+            <div class="spotlight-meta">
+              <span id="spotlight-genre" class="spotlight-genre">Action • RPG</span>
+              <span class="spotlight-rating">★ <span id="spotlight-rating">4.8</span></span>
+            </div>
+            <h2 id="spotlight-title" class="spotlight-title">Black Myth: Wukong</h2>
+            <div class="spotlight-footer">
+              <div class="price-block">
+                <span id="spotlight-old" class="price-old">Rp 699.999</span>
+                <span class="price-now"><span class="rp">Rp</span><span id="spotlight-price">25.000</span></span>
+              </div>
+              <button id="spotlight-buy-btn" class="btn-primary" type="button">+ Keranjang</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="spotlight-dots" class="spotlight-thumbs" aria-label="Pilih game unggulan"></div>
+      </div>
+    </section>
+
+    <!-- Animated Marquee Perks Strip -->
+    <section id="perks" class="marquee-wrap" aria-label="Keunggulan laizy">
+      <div class="marquee-track">
+        <span>⚡ PROSES INSTAN</span>
+        <span class="dot-sep">•</span>
+        <span>🎮 KOLEKSI GAME TERKURASI</span>
+        <span class="dot-sep">•</span>
+        <span>🎁 REQUEST GAME GRATIS</span>
+        <span class="dot-sep">•</span>
+        <span>🛡️ GARANSI AKUN &amp; AKSES</span>
+        <span class="dot-sep">•</span>
+        <span>💸 DISKON HINGGA 96%</span>
+        <span class="dot-sep">•</span>
+        <span>⚡ PROSES INSTAN</span>
+        <span class="dot-sep">•</span>
+        <span>🎮 KOLEKSI GAME TERKURASI</span>
+        <span class="dot-sep">•</span>
+        <span>🎁 REQUEST GAME GRATIS</span>
+        <span class="dot-sep">•</span>
+        <span>🛡️ GARANSI AKUN &amp; AKSES</span>
+        <span class="dot-sep">•</span>
+        <span>💸 DISKON HINGGA 96%</span>
+      </div>
+    </section>
+
+    <!-- Split Catalog Workspace (Sidebar + Grid) -->
+    <section id="katalog" class="catalog-workspace" aria-label="Katalog game laizy">
+      <aside class="catalog-sidebar">
+        <div class="sidebar-panel">
+          <div class="sidebar-block">
+            <h3 class="sidebar-heading">Kategori</h3>
+            <div id="category-tabs" class="sidebar-pills" role="tablist" aria-label="Kategori game">
+              <button class="side-pill active" type="button" data-category="semua">Semua Game</button>
+              <button class="side-pill" type="button" data-category="baru">Game Baru</button>
+              <button class="side-pill" type="button" data-category="terlaris">Terlaris</button>
+              <button class="side-pill" type="button" data-category="online">Online</button>
+              <button class="side-pill" type="button" data-category="offline">Offline</button>
+            </div>
+          </div>
+
+          <div class="sidebar-block">
+            <h3 class="sidebar-heading">Urutkan</h3>
+            <div class="sort-wrapper">
+              <button id="sort-btn" class="sort-pill full-width" type="button" aria-haspopup="listbox" aria-expanded="false">
+                <span class="sort-left">
+                  <svg class="sort-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M6.5 4V16M6.5 4L4 6.5M6.5 4L9 6.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M13.5 16V4M13.5 16L11 13.5M13.5 16L16 13.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span id="sort-label">A — Z</span>
+                </span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M5.5 7.5L10 12L14.5 7.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <ul id="sort-menu" class="sort-menu hidden" role="listbox" aria-label="Urutkan game">
+                <li role="option" data-sort="az" class="selected">A — Z</li>
+                <li role="option" data-sort="za">Z — A</li>
+                <li role="option" data-sort="price-asc">Harga Termurah</li>
+                <li role="option" data-sort="rating-desc">Rating Tertinggi</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="sidebar-block">
+            <h3 class="sidebar-heading">Genre</h3>
+            <div id="genre-tabs" class="genre-chips" aria-label="Filter genre">
+              <button class="chip active" type="button" data-genre="Semua">Semua</button>
+              <button class="chip" type="button" data-genre="Action">Action</button>
+              <button class="chip" type="button" data-genre="Adventure">Adventure</button>
+              <button class="chip" type="button" data-genre="RPG">RPG</button>
+              <button class="chip" type="button" data-genre="Simulation">Simulation</button>
+              <button class="chip" type="button" data-genre="Strategy">Strategy</button>
+              <button class="chip" type="button" data-genre="Sports">Sports</button>
+              <button class="chip" type="button" data-genre="Racing">Racing</button>
+              <button class="chip" type="button" data-genre="Horror">Horror</button>
+              <button class="chip" type="button" data-genre="Indie">Indie</button>
+            </div>
+          </div>
+
+          <!-- Vertical Request Game Card -->
+          <div class="sidebar-request-card">
+            <div class="request-top">
+              <span class="badge-gratis">GRATIS</span>
+              <strong>Game tidak ada di list?</strong>
+            </div>
+            <p>Request game favorit Anda, tim <strong>laizy</strong> tambahkan tanpa biaya.</p>
+            <button id="request-game-btn" class="btn-blue full-width" type="button">
+              Request Game
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 3.5L10.5 8L6 12.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Grid Column -->
+      <div class="catalog-main">
+        <div class="catalog-header">
+          <div>
+            <h2 class="catalog-title">Katalog <span class="text-pink">laizy</span></h2>
+            <p id="result-count" class="catalog-subtitle">Menampilkan 4 game siap main</p>
+          </div>
+          <button id="quick-reset-btn" class="btn-secondary hidden" type="button">Reset Filter</button>
+        </div>
+
+        <div id="games-grid" class="games-grid"></div>
+
+        <div id="empty-state" class="empty-state hidden">
+          <p>Belum ada game yang cocok dengan filter yang dipilih.</p>
+          <button id="reset-filters-btn" class="btn-secondary" type="button">Reset Filter</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Bottom App Bar -->
+  <nav class="mobile-bottom-nav" aria-label="Navigasi HP">
+    <a href="#hero" class="bottom-nav-item active" data-bottom-nav="hero">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+        <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z" stroke-linejoin="round" />
+      </svg>
+      <span>Explore</span>
+    </a>
+    <a href="#katalog" class="bottom-nav-item" data-bottom-nav="katalog">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+        <rect x="3" y="4" width="8" height="7" rx="2" />
+        <rect x="13" y="4" width="8" height="7" rx="2" />
+        <rect x="3" y="13" width="8" height="7" rx="2" />
+        <rect x="13" y="13" width="8" height="7" rx="2" />
+      </svg>
+      <span>Katalog</span>
+    </a>
+    <button id="bottom-cart-btn" class="bottom-nav-item" type="button">
+      <span class="bottom-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <path d="M3 4H5.2L7.4 14.5C7.6 15.4 8.4 16 9.3 16H18.2C19.1 16 19.9 15.4 20.1 14.5L21.5 7.5H6" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="9.5" cy="19.5" r="1.3" fill="currentColor" stroke="none" />
+          <circle cx="18" cy="19.5" r="1.3" fill="currentColor" stroke="none" />
+        </svg>
+        <span id="bottom-cart-badge" class="bottom-cart-badge hidden">0</span>
+      </span>
+      <span>Keranjang</span>
+    </button>
+    <button id="bottom-request-btn" class="bottom-nav-item" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+        <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+      </svg>
+      <span>Request</span>
+    </button>
+    <button id="bottom-help-btn" class="bottom-nav-item" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+        <path d="M21 11.5C21 16.2 16.9 20 12 20C10.4 20 8.9 19.6 7.6 18.9L3 20L4.3 15.8C3.5 14.5 3 13.1 3 11.5C3 6.8 7.1 3 12 3C16.9 3 21 6.8 21 11.5Z" stroke-linejoin="round" />
+      </svg>
+      <span>Bantuan</span>
+    </button>
+  </nav>
+
+  <!-- Floating Help Widget -->
+  <div class="help-widget">
+    <div id="help-tooltip" class="help-tooltip">
+      Butuh Bantuan?
+    </div>
+    <button id="help-btn" class="help-fab" type="button" aria-label="Butuh Bantuan?">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 11.5C21 16.2 16.9 20 12 20C10.4 20 8.9 19.6 7.6 18.9L3 20L4.3 15.8C3.5 14.5 3 13.1 3 11.5C3 6.8 7.1 3 12 3C16.9 3 21 6.8 21 11.5Z" stroke-linejoin="round" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Cart Drawer -->
+  <aside id="cart-drawer" class="drawer hidden" aria-label="Keranjang belanja">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <div class="drawer-panel">
+      <div class="modal-header">
+        <h2>Keranjang laizy</h2>
+        <button class="icon-close" type="button" data-close-drawer aria-label="Tutup">&times;</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Total</span>
+          <strong id="cart-total">Rp 0</strong>
+        </div>
+        <button id="checkout-btn" class="btn-primary full-width" type="button">Lanjut Pembayaran</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Modal -->
+  <div id="modal-root" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modal-title">Modal</h2>
+        <button class="icon-close" type="button" data-close-modal aria-label="Tutup">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

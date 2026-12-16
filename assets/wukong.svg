@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="wk-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171b1a" />
+      <stop offset="50%" stop-color="#252822" />
+      <stop offset="100%" stop-color="#0b0c0e" />
+    </linearGradient>
+    <radialGradient id="wk-glow" cx="68%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#d4a259" stop-opacity="0.35" />
+      <stop offset="60%" stop-color="#5c4728" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0a0b0d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="wk-mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b948e" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0e1013" stop-opacity="0.92" />
+    </linearGradient>
+    <linearGradient id="wk-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7d08a" />
+      <stop offset="50%" stop-color="#b9833a" />
+      <stop offset="100%" stop-color="#4e3415" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="420" fill="url(#wk-bg)" />
+  <rect width="640" height="420" fill="url(#wk-glow)" />
+
+  <!-- Distant mountain & temple silhouettes -->
+  <path d="M0 290 Q120 220 260 275 T520 245 L640 270 L640 420 L0 420 Z" fill="#131516" opacity="0.85" />
+  <path d="M40 250 L78 215 L116 250 Z M52 225 L104 225 L96 205 L60 205 Z" fill="#191c1b" opacity="0.7" />
+  <path d="M270 300 Q390 255 510 295 T640 280 L640 420 L270 420 Z" fill="#0d0e11" opacity="0.95" />
+
+  <!-- Monkey King Warrior Silhouette & Armor Details -->
+  <g transform="translate(365, 48)">
+    <!-- Staff -->
+    <line x1="150" y1="-15" x2="45" y2="345" stroke="url(#wk-gold)" stroke-width="8" stroke-linecap="round" />
+    <line x1="150" y1="-15" x2="45" y2="345" stroke="#ffe5a3" stroke-width="1.5" opacity="0.55" />
+
+    <!-- Cape / Fur Mantle -->
+    <path d="M72 95 C30 130 10 230 22 335 L195 335 C205 220 175 130 132 95 Z" fill="#151311" />
+    <!-- Gold Shoulders -->
+    <path d="M48 110 C62 88 85 88 92 108 L65 138 Z" fill="url(#wk-gold)" />
+    <path d="M158 110 C144 88 121 88 114 108 L141 138 Z" fill="url(#wk-gold)" />
+    <!-- Torso Armor -->
+    <path d="M76 105 L130 105 L142 230 L64 230 Z" fill="#231c15" stroke="#9b6d31" stroke-width="2" />
+    <circle cx="103" cy="146" r="17" fill="url(#wk-gold)" opacity="0.9" />
+    <circle cx="103" cy="146" r="10" fill="#2b1e12" />
+    <!-- Head & Golden Crown Circlet -->
+    <ellipse cx="103" cy="64" rx="25" ry="29" fill="#201812" />
+    <path d="M78 52 Q103 40 128 52" fill="none" stroke="#f2c46d" stroke-width="4.5" stroke-linecap="round" />
+    <!-- Glowing eyes -->
+    <ellipse cx="94" cy="64" rx="3.2" ry="1.8" fill="#ffd97d" />
+    <ellipse cx="112" cy="64" rx="3.2" ry="1.8" fill="#ffd97d" />
+    <!-- Headband tails -->
+    <path d="M126 52 Q168 38 196 58 Q170 64 130 60 Z" fill="#a87634" opacity="0.78" />
+    <path d="M128 56 Q178 68 205 94 Q172 86 128 66 Z" fill="#7d5522" opacity="0.65" />
+  </g>
+
+  <!-- Atmospheric floating embers -->
+  <circle cx="430" cy="130" r="2" fill="#f7c873" opacity="0.8" />
+  <circle cx="545" cy="195" r="1.6" fill="#f7c873" opacity="0.65" />
+  <circle cx="388" cy="240" r="1.8" fill="#f7c873" opacity="0.7" />
+  <circle cx="315" cy="160" r="1.4" fill="#d9cbb0" opacity="0.5" />
+
+  <rect width="640" height="420" fill="url(#wk-mist)" />
+
+  <!-- Title Lockup on Left -->
+  <g transform="translate(46, 175)">
+    <text x="0" y="0" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="6" fill="#cfc7b4" opacity="0.9">BLACK MYTH</text>
+    <text x="0" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" letter-spacing="4" fill="#f2ead9">WUKONG</text>
+    <line x1="0" y1="56" x2="120" y2="56" stroke="#c99749" stroke-width="2" opacity="0.8" />
+  </g>
+</svg>

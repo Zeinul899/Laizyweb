@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="fc-sky" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#c6d8ec" />
+      <stop offset="55%" stop-color="#8da7c7" />
+      <stop offset="100%" stop-color="#22354a" />
+    </linearGradient>
+    <linearGradient id="fc-pitch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c6f3e" />
+      <stop offset="100%" stop-color="#13331c" />
+    </linearGradient>
+    <linearGradient id="fc-vignette" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b1322" stop-opacity="0.65" />
+      <stop offset="55%" stop-color="#0b1322" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#0b1322" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="420" fill="url(#fc-sky)" />
+
+  <!-- Stadium Roof & Crowd Tiers -->
+  <path d="M0 110 Q320 40 640 120 L640 275 L0 275 Z" fill="#32465d" opacity="0.65" />
+  <path d="M0 150 Q320 95 640 160 L640 275 L0 275 Z" fill="#1e2b3a" opacity="0.82" />
+  <path d="M0 205 Q320 170 640 212 L640 275 L0 275 Z" fill="#141e29" />
+
+  <!-- Stadium Floodlights -->
+  <circle cx="195" cy="88" r="30" fill="#ffffff" opacity="0.32" />
+  <circle cx="485" cy="95" r="36" fill="#ffffff" opacity="0.28" />
+
+  <!-- Pitch -->
+  <rect x="0" y="268" width="640" height="152" fill="url(#fc-pitch)" />
+  <line x1="0" y1="292" x2="640" y2="292" stroke="#ffffff" stroke-width="2" opacity="0.22" />
+  <ellipse cx="320" cy="360" rx="140" ry="26" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.18" />
+
+  <!-- Star Footballer in White Kit -->
+  <g transform="translate(350, 48)">
+    <!-- Shadow -->
+    <ellipse cx="95" cy="342" rx="68" ry="12" fill="#091a0f" opacity="0.55" />
+    <!-- Shorts & Legs -->
+    <path d="M62 215 L128 215 L136 268 L104 268 L95 236 L86 268 L54 268 Z" fill="#f1f5f9" />
+    <rect x="64" y="268" width="16" height="65" rx="6" fill="#9b6f4e" />
+    <rect x="110" y="268" width="16" height="65" rx="6" fill="#9b6f4e" />
+    <!-- White Jersey with Navy Trim -->
+    <path d="M50 96 L78 82 L112 82 L140 96 L168 142 L144 156 L128 126 L128 216 L62 216 L62 126 L46 156 L22 142 Z" fill="#ffffff" />
+    <path d="M78 82 Q95 96 112 82" fill="none" stroke="#1e293b" stroke-width="5" />
+    <rect x="62" y="132" width="66" height="6" fill="#0f172a" opacity="0.12" />
+    <!-- Arms -->
+    <path d="M35 148 L12 182 L28 190 L50 156 Z" fill="#9b6f4e" />
+    <path d="M155 148 L178 182 L162 190 L140 156 Z" fill="#9b6f4e" />
+    <!-- Head -->
+    <rect x="86" y="64" width="18" height="22" rx="6" fill="#9b6f4e" />
+    <ellipse cx="95" cy="46" rx="22" ry="25" fill="#9b6f4e" />
+    <path d="M74 38 Q95 16 116 38 Q112 24 95 22 Q78 24 74 38 Z" fill="#18181b" />
+    <!-- Gold crest -->
+    <circle cx="110" cy="122" r="6" fill="#eab308" />
+  </g>
+
+  <rect width="640" height="420" fill="url(#fc-vignette)" />
+
+  <!-- FC 27 Branding on Left -->
+  <g transform="translate(38, 138)">
+    <rect x="0" y="0" width="96" height="22" rx="4" fill="#0f172a" opacity="0.85" />
+    <text x="10" y="15" font-family="Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="1.5" fill="#e2e8f0">EA SPORTS</text>
+    <text x="0" y="84" font-family="'Segoe UI', Arial, sans-serif" font-size="68" font-weight="900" font-style="italic" letter-spacing="-3" fill="#ffffff">FC27</text>
+    <polygon points="154,28 190,28 172,56" fill="#22c55e" />
+  </g>
+</svg>

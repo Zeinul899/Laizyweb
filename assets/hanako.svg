@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="hn-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#172022" />
+      <stop offset="100%" stop-color="#080a0c" />
+    </linearGradient>
+    <radialGradient id="hn-doorglow" cx="56%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#991b1b" stop-opacity="0.45" />
+      <stop offset="70%" stop-color="#0f171a" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#050608" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="640" height="420" fill="url(#hn-wall)" />
+
+  <!-- School Restroom Wooden Stalls -->
+  <g stroke="#2a3538" stroke-width="2" fill="#101618">
+    <rect x="18" y="34" width="120" height="350" />
+    <rect x="150" y="34" width="118" height="350" />
+    <rect x="280" y="34" width="142" height="350" fill="#090c0e" />
+    <rect x="434" y="34" width="186" height="350" />
+  </g>
+
+  <!-- Overhead Fluorescent Flicker & Door Glow -->
+  <rect x="180" y="8" width="280" height="8" rx="4" fill="#cbd5e1" opacity="0.32" />
+  <rect width="640" height="420" fill="url(#hn-doorglow)" />
+
+  <!-- Hanako Spirit Silhouette in Open Stall -->
+  <g transform="translate(306, 86)">
+    <!-- Hair -->
+    <path d="M22 48 C18 14 78 14 74 48 L80 98 L16 98 Z" fill="#09090b" />
+    <!-- Pale Face -->
+    <ellipse cx="48" cy="54" rx="20" ry="23" fill="#d4d4d8" />
+    <!-- Bangs -->
+    <path d="M26 42 L34 55 L42 40 L50 56 L58 41 L68 54 L70 34 C58 22 36 22 26 42 Z" fill="#09090b" />
+    <!-- Hollow Eyes -->
+    <circle cx="39" cy="57" r="3.8" fill="#09090b" />
+    <circle cx="57" cy="57" r="3.8" fill="#09090b" />
+    <circle cx="39" cy="57" r="1.2" fill="#ef4444" />
+    <circle cx="57" cy="57" r="1.2" fill="#ef4444" />
+    <!-- White Shirt & Red Pinafore Dress -->
+    <path d="M24 96 L72 96 L82 146 L14 146 Z" fill="#e4e4e7" />
+    <path d="M28 96 L68 96 L88 226 L8 226 Z" fill="#b91c1c" />
+    <rect x="33" y="96" width="8" height="45" fill="#991b1b" />
+    <rect x="55" y="96" width="8" height="45" fill="#991b1b" />
+  </g>
+
+  <!-- VHS Scanline Subtle Bars -->
+  <g opacity="0.16" fill="#000000">
+    <rect y="40" width="640" height="2" />
+    <rect y="92" width="640" height="2" />
+    <rect y="148" width="640" height="2" />
+    <rect y="206" width="640" height="2" />
+    <rect y="264" width="640" height="2" />
+    <rect y="322" width="640" height="2" />
+    <rect y="380" width="640" height="2" />
+  </g>
+
+  <!-- Japanese Horror Typography -->
+  <g transform="translate(42, 128)">
+    <text x="0" y="0" font-family="serif" font-size="14" letter-spacing="3" fill="#e4e4e7" opacity="0.82">トイレの</text>
+    <text x="0" y="44" font-family="serif" font-size="34" font-weight="700" fill="#f4f4f5">花子さん</text>
+    <text x="0" y="88" font-family="Impact, Arial Black, sans-serif" font-size="30" letter-spacing="4" fill="#dc2626">HANAKO</text>
+  </g>
+</svg>

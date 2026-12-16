@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="fm-sky" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#1e2948" />
+      <stop offset="50%" stop-color="#3b3668" />
+      <stop offset="85%" stop-color="#9e5a4e" />
+      <stop offset="100%" stop-color="#141824" />
+    </linearGradient>
+    <linearGradient id="fm-road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b1f2c" />
+      <stop offset="100%" stop-color="#0a0c12" />
+    </linearGradient>
+    <linearGradient id="fm-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090a10" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#090a10" stop-opacity="0.72" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="420" fill="url(#fm-sky)" />
+
+  <!-- Setting Sun -->
+  <circle cx="465" cy="190" r="64" fill="#fb923c" opacity="0.35" />
+  <circle cx="465" cy="190" r="38" fill="#fdba74" opacity="0.45" />
+
+  <!-- Downtown Los Santos Skyline -->
+  <g fill="#141724">
+    <rect x="40" y="175" width="34" height="145" />
+    <rect x="82" y="140" width="42" height="180" />
+    <rect x="134" y="195" width="28" height="125" />
+    <rect x="172" y="110" width="48" height="210" rx="4" />
+    <rect x="232" y="160" width="38" height="160" />
+    <rect x="370" y="185" width="45" height="135" />
+    <rect x="424" y="150" width="36" height="170" />
+    <rect x="520" y="170" width="52" height="150" />
+  </g>
+
+  <!-- Palm Tree Silhouettes -->
+  <g fill="#0c0e16">
+    <path d="M92 330 Q84 230 74 165" stroke="#0c0e16" stroke-width="8" fill="none" />
+    <path d="M74 165 Q42 150 22 175 M74 165 Q46 135 28 140 M74 165 Q82 132 106 138 M74 165 Q106 155 122 176" stroke="#0c0e16" stroke-width="5" stroke-linecap="round" fill="none" />
+    <path d="M565 340 Q575 245 588 180" stroke="#0c0e16" stroke-width="8" fill="none" />
+    <path d="M588 180 Q558 164 540 186 M588 180 Q568 148 548 152 M588 180 Q604 148 626 158 M588 180 Q618 176 634 198" stroke="#0c0e16" stroke-width="5" stroke-linecap="round" fill="none" />
+  </g>
+
+  <!-- Highway & Sports Car Silhouette -->
+  <polygon points="0,310 640,285 640,420 0,420" fill="url(#fm-road)" />
+  <line x1="20" y1="358" x2="620" y2="335" stroke="#f59e0b" stroke-width="2" stroke-dasharray="18 14" opacity="0.45" />
+  <g transform="translate(390, 315)">
+    <path d="M12 24 L36 8 L96 6 L130 22 L148 26 L146 38 L8 40 Z" fill="#0b0d14" stroke="#334155" stroke-width="1.5" />
+    <circle cx="36" cy="40" r="10" fill="#111827" stroke="#64748b" stroke-width="2" />
+    <circle cx="122" cy="39" r="10" fill="#111827" stroke="#64748b" stroke-width="2" />
+    <circle cx="143" cy="30" r="3" fill="#ef4444" />
+  </g>
+
+  <rect width="640" height="420" fill="url(#fm-dark)" />
+
+  <!-- GTA V subtle badge + FiveM Center Logo -->
+  <g transform="translate(320, 42)" text-anchor="middle">
+    <text x="0" y="0" font-family="Impact, Arial Black, sans-serif" font-size="16" fill="#e2e8f0" opacity="0.88">grand theft auto</text>
+    <circle cx="0" cy="24" r="14" fill="#15803d" stroke="#ffffff" stroke-width="2" />
+    <text x="0" y="30" font-family="Georgia, serif" font-size="17" font-weight="900" fill="#ffffff">V</text>
+  </g>
+
+  <g transform="translate(178, 168)">
+    <!-- FiveM Chevron Mark -->
+    <polygon points="36,0 56,0 76,68 54,68 46,38 38,68 16,68" fill="#ffffff" />
+    <polygon points="46,16 53,36 39,36" fill="#f97316" />
+    <text x="92" y="54" font-family="'Segoe UI', Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1" fill="#ffffff">FiveM</text>
+  </g>
+</svg>
