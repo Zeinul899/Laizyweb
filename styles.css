@@ -509,8 +509,117 @@ body.scroll-lock {
   color: var(--text-muted);
 }
 
+/* Tombol Sosial Media (TikTok, Instagram & Facebook) */
+.hero-social {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: rgba(13, 10, 32, 0.92);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.22s ease, background-color 0.2s ease;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn-tiktok {
+  border: 1px solid rgba(0, 229, 255, 0.42);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.42), 0 0 14px rgba(0, 229, 255, 0.14);
+}
+
+.btn-tiktok:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent, #ff2e97);
+  background: rgba(24, 16, 52, 0.95);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5), -3px 0 14px rgba(0, 229, 255, 0.3), 3px 0 14px rgba(255, 46, 151, 0.32);
+}
+
+.btn-instagram {
+  border: 1px solid rgba(255, 46, 151, 0.45);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.42), 0 0 14px rgba(255, 46, 151, 0.16);
+}
+
+.btn-instagram:hover {
+  transform: translateY(-2px);
+  border-color: #fb7185;
+  background: rgba(34, 14, 44, 0.95);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5), 0 0 18px rgba(255, 46, 151, 0.36), 0 0 12px rgba(251, 146, 60, 0.22);
+}
+
+.btn-facebook {
+  border: 1px solid rgba(59, 130, 246, 0.5);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.42), 0 0 14px rgba(24, 119, 242, 0.18);
+}
+
+.btn-facebook:hover {
+  transform: translateY(-2px);
+  border-color: #60a5fa;
+  background: rgba(16, 26, 58, 0.95);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5), 0 0 18px rgba(59, 130, 246, 0.42), 0 0 12px rgba(0, 229, 255, 0.2);
+}
+
+.btn-social:active {
+  transform: scale(0.93);
+}
+
+.social-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.tiktok-icon {
+  color: #ffffff;
+  filter: drop-shadow(-1.5px 0 0 #00e5ff) drop-shadow(1.5px 0 0 #ff2e97);
+}
+
+.instagram-icon {
+  color: #ff6ab5;
+  filter: drop-shadow(0 0 6px rgba(255, 46, 151, 0.55));
+}
+
+.facebook-icon {
+  color: #3b82f6;
+  filter: drop-shadow(0 0 6px rgba(59, 130, 246, 0.6));
+}
+
+.social-label {
+  color: #e5e7eb;
+}
+
+.tiktok-handle {
+  color: var(--accent-cyan, #00e5ff);
+  font-weight: 800;
+}
+
+.instagram-handle {
+  color: #ff85c0;
+  font-weight: 800;
+}
+
+.facebook-handle {
+  color: #60a5fa;
+  font-weight: 800;
+}
+
 .hero-search {
-  margin-top: 24px;
+  margin-top: 18px;
   width: 100%;
   max-width: 560px;
   display: flex;
@@ -2115,6 +2224,23 @@ body.scroll-lock {
     bottom: 82px;
     max-width: calc(100vw - 24px);
     text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-social {
+    gap: 8px;
+  }
+
+  .btn-social {
+    min-height: 38px;
+    padding: 0 14px;
+    font-size: 12px;
+  }
+
+  .social-icon {
+    width: 16px;
+    height: 16px;
   }
 }
 
